@@ -1,8 +1,6 @@
-Welcome to the splash_page wiki!
+# Release/edit Notes
 
-Release Notes
-
-10.2.18
+### 10.2.18
 - header icons are updated with links, all have a green hover effect to indicate link
 - set up google analytics for domain, added correct GA code to footer
 - submit my talk button linked correctly, and styled as a link rather than button
